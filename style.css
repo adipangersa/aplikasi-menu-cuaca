@@ -1,0 +1,32 @@
+:root { --senja:#c2562b; --gelap:#2b1d16; --krem:#fbf3e8; --kartu:#fff; --garis:#ead9c4; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--krem); color:var(--gelap); line-height:1.5; }
+.hero { padding:2rem 1rem 1.5rem; text-align:center; color:#fff; background:linear-gradient(160deg,#3b2417,#c2562b 70%,#f0a04b); transition:background .4s; }
+.hero[data-cuaca="hujan"], .hero[data-cuaca="badai"] { background:linear-gradient(160deg,#1f2a36,#3d5368 70%,#7a96ad); }
+.hero[data-cuaca="berawan"] { background:linear-gradient(160deg,#3b3a3a,#7b6f66 70%,#c9b8a6); }
+.hero[data-cuaca="panas"] { background:linear-gradient(160deg,#7a2a10,#e0661f 70%,#ffc15a); }
+.brand { letter-spacing:.2em; text-transform:uppercase; font-size:.8rem; margin:0; opacity:.9; }
+h1 { margin:.3rem 0 1rem; font-size:clamp(1.6rem,5vw,2.4rem); }
+.cuaca { font-size:1.15rem; min-height:1.8rem; margin-bottom:1rem; }
+.kontrol { display:flex; gap:.6rem; justify-content:center; flex-wrap:wrap; align-items:end; }
+.kontrol label { display:flex; flex-direction:column; text-align:left; font-size:.8rem; gap:.2rem; }
+select, button { font:inherit; padding:.5rem .8rem; border-radius:.6rem; border:1px solid rgba(255,255,255,.5); background:rgba(255,255,255,.18); color:#fff; cursor:pointer; }
+select option { color:#000; }
+.manual { display:flex; gap:.4rem; justify-content:center; flex-wrap:wrap; margin-top:1rem; }
+.manual button { font-size:.85rem; padding:.3rem .7rem; border-radius:2rem; }
+.manual button[aria-pressed="true"] { background:#fff; color:var(--gelap); }
+main { max-width:960px; margin:0 auto; padding:1.5rem 1rem 3rem; }
+h2 { margin:1.5rem 0 .4rem; }
+.pesan { margin:0 0 1rem; color:#6b5646; }
+.grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+.grid.kecil { grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); }
+.kartu { background:var(--kartu); border:1px solid var(--garis); border-radius:1rem; padding:1rem; display:flex; flex-direction:column; gap:.3rem; }
+.rekom .kartu, .grid:not(.kecil) .kartu { border:2px solid var(--senja); box-shadow:0 4px 14px rgba(194,86,43,.15); }
+.emoji { font-size:2.2rem; }
+.kartu h3 { margin:0; font-size:1.1rem; }
+.kartu p { margin:0; font-size:.9rem; color:#6b5646; flex:1; }
+.baris { display:flex; justify-content:space-between; align-items:center; margin-top:.4rem; }
+.harga { font-weight:700; color:var(--senja); }
+.label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; background:var(--krem); border:1px solid var(--garis); border-radius:2rem; padding:.1rem .5rem; }
+.badge { align-self:flex-start; font-size:.75rem; background:var(--senja); color:#fff; border-radius:2rem; padding:.1rem .6rem; }
+footer { text-align:center; padding:1.5rem 1rem; font-size:.8rem; color:#6b5646; }

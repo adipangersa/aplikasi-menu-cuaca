@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kedai Kopi Senja – Menu Sesuai Cuaca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="brand">Kedai Kopi Senja</p>
+    <h1>Mau minum apa hari ini?</h1>
+    <div id="cuaca" class="cuaca" aria-live="polite">Memeriksa cuaca…</div>
+    <div class="kontrol">
+      <label>Kota
+        <select id="kota"></select>
+      </label>
+      <button id="btn-lokasi" type="button">📍 Pakai lokasi saya</button>
+    </div>
+    <div class="manual" role="group" aria-label="Pilih cuaca manual" id="manual"></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>3 Rekomendasi untuk Kamu</h2>
+      <p id="pesan" class="pesan"></p>
+      <div id="rekomendasi" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>Semua Menu</h2>
+      <div id="menu-semua" class="grid kecil"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Menu dan harga di sini hanya contoh (dummy). Data cuaca dari Open-Meteo.</p>
+  </footer>
+
+  <script src="src/menu.js"></script>
+  <script src="src/rekomendasi.js"></script>
+  <script src="src/cuaca.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
